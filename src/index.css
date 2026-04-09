@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@500;700;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body,
+#root {
+  @apply bg-obsidian text-platinum min-h-screen font-sans antialiased;
+}
+
+body {
+  overflow-x: hidden;
+  background-image:
+    radial-gradient(circle at 25% 15%, rgba(182, 160, 122, 0.18), transparent 32%),
+    radial-gradient(circle at 70% 5%, rgba(255, 255, 255, 0.05), transparent 22%),
+    linear-gradient(145deg, #050505, #090909 45%, #101010);
+}
+
+.section-shell {
+  @apply relative mx-auto w-[min(1280px,92%)] py-20 md:py-28;
+}
+
+.glass {
+  @apply backdrop-blur-xl bg-white/5 border border-white/10;
+}
+
+.noise::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.2;
+  background-image: url('https://www.transparenttextures.com/patterns/asfalt-dark.png');
+}
